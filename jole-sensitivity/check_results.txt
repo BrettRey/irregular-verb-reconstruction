@@ -1,0 +1,2 @@
+All 28 paired sample sizes, RMSE gains and Monte Carlo errors agree.
+wins 14 8 worst absolute fitted difference 2.886579864025407e-15

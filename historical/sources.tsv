@@ -1,0 +1,8 @@
+resource	edition	credit	identity	use
+OEDT	f7009986fcc648502acba49955c621546edb1db8	Martín Arista et al., Nerthus Project, UD Old English OEDT, based on ParCorOEv3 and Domínguez Barragán (2024)	https://huggingface.co/datasets/Nerthus-Project/UD_Old_English-OEDT	CC BY-SA 4.0. All three CSV splits, VERB and AUX, with repeat log.
+Kaikki	2026-10-01 dump, extracted 2026-10-30	English Wiktionary contributors, extracted with Wiktextract by Tatu Ylonen	https://kaikki.org/dictionary/Old%20English/	Old English ang-conj and direct or Middle English descendant paths. Mutable snapshot pinned by hash.
+EWT	491be069d36e378f67c29f183699eea88308ea42	Universal Dependencies English Web Treebank contributors	https://universaldependencies.org/treebanks/en_ewt/	CC BY-SA 4.0. All three splits, integer token IDs, VERB and AUX, VBD forms.
+Lieberman et al.	2007	Nature 449, 713–716, Table 1 and appended manuscript counts	https://doi.org/10.1038/nature06137	Selected comparison cohort only.
+Derived tables	2026-12-14	See component credits above	https://creativecommons.org/licenses/by-sa/4.0/	Normalized labels, aggregate counts, paths and token indexes. Preserve attribution and share-alike terms.
+Kaikki English	2026-10-01 dump, extracted 2026-10-30	English Wiktionary contributors, extracted with Wiktextract by Tatu Ylonen	https://kaikki.org/dictionary/English/	English verb etymologies and forms. Related to the Old English extract, no independent replication.
+Fertig	2009, GLAC 15, pp. 1–2	David Fertig, Are strong verbs really dying to fit in?	GLAC 15 handout, pp. 1–2	Possible mergers and derivational reanalysis.

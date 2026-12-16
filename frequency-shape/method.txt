@@ -1,0 +1,30 @@
+Exploratory check of the frequency exponent, prompted by inspection of Figure 1.
+Run python3 frequency-shape/check.py then python3 frequency-shape/verify.py from the project root.
+
+177 histories, original coding at 800, 1100 and 2000. A single rate per verb over time.
+x = ln(frequency / 0.001). Response function = log hazard over 1200 years.
+Normal intercept and slope priors as in study.py, anchored at x=0.
+Quadratic adds c x^2 / 2. Spline uses natural cubic interpolation with knots
+at -8, -4.5, -1, 2.5 and 6. Its nonlinear part has zero value and slope at x=0.
+Independent centred normal priors on interior knot second derivatives are scaled
+so the expected squared curvature averaged over the knot span equals sd squared,
+matching the quadratic prior on c. Main sd 0.08, sensitivity 0.04 and 0.16.
+These are exploratory regularization choices. No monotonicity constraint.
+
+scores.csv sums held-out log probabilities of early loss, late loss or survival,
+averaged over three seeded 10-fold partitions shared by every fit. Higher is better.
+gain is relative to linear in the same series. paired_se uses the 177 verb-level
+differences averaged over partitions. This is descriptive because training sets
+overlap. min_gain and max_gain give the range over partitions. Corpus series
+reuse verbs and the two BNC series reuse the same corpus.
+heldout.csv gives each fold and held-out log probability. Posterior integration
+uses importance sampling from a t7 proposal based on local posterior curvature.
+Two scrambled Sobol draws of 2048 points each per training fit, combined on the
+probability scale. scramble_gap gives the largest absolute total log score
+difference between scrambles across partitions. min_ess_fraction uses normalized
+weight concentration as a diagnostic. Full fits use 32768 points.
+derivatives.csv uses full data. First derivative is the local frequency exponent,
+second derivative its change per natural-log unit of frequency. lo and hi are
+pointwise 5th and 95th posterior percentiles, positive gives posterior mass above
+zero. Slope differences use paired posterior draws. These derivatives concern
+frequency, not calendar time. Linear curvature is fixed at zero by construction.

@@ -1,0 +1,14 @@
+boundary, sd, grid 1100 0.3 1 early [-0.6  -0.44 -0.3 ] late [-0.62 -0.48 -0.34] late-early [-0.24 -0.04  0.16] P(late slope more negative) 0.6223044008811627 edge 2.511399068372974e-81
+boundary, sd, grid 1100 0.6 1 early [-0.64 -0.48 -0.32] late [-0.66 -0.52 -0.36] late-early [-0.24 -0.04  0.18] P(late slope more negative) 0.6144333348491805 edge 1.639361703849352e-70
+boundary, sd, grid 1100 1.2 1 early [-0.64 -0.48 -0.32] late [-0.68 -0.52 -0.38] late-early [-0.26 -0.04  0.18] P(late slope more negative) 0.6126512127250441 edge 8.040052641601064e-68
+boundary, sd, grid 1200 0.3 1 early [-0.58 -0.44 -0.28] late [-0.62 -0.48 -0.34] late-early [-0.26 -0.06  0.14] P(late slope more negative) 0.6703675394318835 edge 5.186638054428688e-77
+boundary, sd, grid 1200 0.6 1 early [-0.62 -0.46 -0.32] late [-0.68 -0.52 -0.38] late-early [-0.26 -0.06  0.16] P(late slope more negative) 0.666473383888351 edge 2.288807450949359e-66
+boundary, sd, grid 1200 1.2 1 early [-0.64 -0.48 -0.32] late [-0.68 -0.52 -0.38] late-early [-0.26 -0.06  0.16] P(late slope more negative) 0.665797208267612 edge 1.0161665848116193e-63
+boundary, sd, grid 1100 0.6 2 early [-0.63 -0.48 -0.32] late [-0.67 -0.51 -0.37] late-early [-0.25 -0.04  0.17] P(late slope more negative) 0.6146022887395142 edge 2.940350152242749e-71
+class 6 [12  9  1] rates [0.00095894 0.00244136]
+class 5 [50 29 14] rates [0.00181576 0.00080915]
+strong only 125 [17 36 72] [-0.54609476 -0.6841629  -0.54479638 -0.41538462  2.13197353  1.77863346
+  2.12813955  2.58170792  2.145789  ]
+all other labels 52 [15 11 26] [-0.53247883 -0.7239819  -0.53484163 -0.34570136  2.09210848  1.61485286
+  2.09897249  2.72822721  2.11925345]
+Top two frequency groups [('be', 'i|s|w'), ('come', 's'), ('do', 'i'), ('find', 's'), ('get', ''), ('give', 's'), ('go', 'i'), ('have', 'w'), ('know', 's'), ('say', 'w'), ('see', 's'), ('take', 's'), ('think', 'w')]

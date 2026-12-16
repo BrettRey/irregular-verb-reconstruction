@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.DS_Store
+*.pyc
+*.pdf
+verbs.csv
+results/bnc_counts.csv
+results/period_counts.csv
+results/me_screen.csv
+historical/cohort_labels.csv
+historical/cohort_candidates.csv

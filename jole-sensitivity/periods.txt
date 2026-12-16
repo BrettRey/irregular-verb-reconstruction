@@ -1,0 +1,12 @@
+population projection no real time effect 0 [-1.5 -0.5  0. ] ratio 1.0
+period 1100 variance 0 holdout False beta [-0.62 -0.5  -0.4 ] ratio [0.60653066 0.90483742 1.34985881] P1 -
+population projection no real time effect 0.5 [-1.48118529 -0.43206843 -0.21943938] ratio 0.8029688290792163
+constant 0.5 [-0.57903779 -0.71402715 -0.57466063 -0.44524887  2.23159554  1.85381559
+  2.21809517  2.69083569  2.24539194]
+period 1100 variance 0.5 holdout False beta [-0.74 -0.6  -0.46] ratio [0.81873075 1.22140276 1.8221188 ] P1 -
+population projection no real time effect 1 [-1.49829828 -0.39132209 -0.36133762] ratio 0.6967437269415969
+constant 1 [-0.63672095 -0.79366516 -0.63438914 -0.48506787  2.41737602  1.95902492
+  2.40957429  3.00492778  2.43746449]
+period 1100 variance 1 holdout False beta [-0.84 -0.68 -0.52] ratio [1.         1.4918247  2.22554093] P1 -
+period 1200 variance 0 holdout False beta [-0.6  -0.5  -0.38] ratio [0.90483742 1.34985881 2.01375271] P1 -
+period 1100 variance 0 holdout True beta [-0.78 -0.62 -0.48] ratio [0.54881164 0.81873075 1.22140276] P1 0.23837472018955602

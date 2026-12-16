@@ -1,0 +1,32 @@
+illustrative recodings, beta regression, individual beta mean, multiplier with 90% limits
+dive exclude -0.510977 [-0.50545778  2.01518956  1.73021369  2.3439784 ]
+dive 0 -0.511609 [-0.50522309  2.01453404  1.73021369  2.3439784 ]
+dive 1 -0.512044 [-0.50532471  2.01481785  1.73021369  2.3439784 ]
+dig dive strew exclude -0.512252 [-0.50693768  2.01932812  1.75425652  2.3439784 ]
+dig dive strew 0 -0.512416 [-0.50456959  2.01270982  1.73021369  2.3439784 ]
+dig dive strew 1 -0.512776 [-0.50403525  2.01121945  1.73021369  2.3439784 ]
+sow strew swell exclude -0.515857 [-0.50864944  2.02412569  1.75425652  2.3439784 ]
+sow strew swell 0 -0.5176 [-0.51009659  2.02819051  1.75425652  2.3439784 ]
+sow strew swell 1 -0.518795 [-0.50876526  2.0244507   1.75425652  2.3439784 ]
+dig dive sow strew swell exclude -0.517452 [-0.50592275  2.01648894  1.75425652  2.3439784 ]
+dig dive sow strew swell 0 -0.51862 [-0.50270561  2.00751562  1.73021369  2.31185317]
+dig dive sow strew swell 1 -0.519671 [-0.50254289  2.00706283  1.73021369  2.31185317]
+ME losses original class 6 Counter({'N': 3}) chide snip spew
+ME losses original class 5 Counter({'N': 21}) bark bellow blend braid cringe drip fret low milk mourn mow prescribe redden reek scrape seethe span spurn uproot warp wield
+ME losses original class 4 Counter({'N': 8}) drag reckon rush sigh slip smoke stroke yell
+ME losses original class 3 Counter() 
+ME losses original class 2 Counter() 
+ME losses original class 1 Counter() 
+broad labels Counter({'s': 125, 'w': 24, 's|w': 17, '': 7, 'i': 2, 'i|s|w': 1, 'pp|w': 1})
+32 timing labels treated as unknown (diagnostic only) [-0.46895053 -0.58461538 -0.46515837 -0.35565611  1.91573905  1.63729266
+  1.90569434  2.24891755  1.92408201]
+all timing withheld [-0.56705804 -0.7040724  -0.56470588 -0.43529412  2.19484047  1.82840825
+  2.18769522  2.65395663  2.20873274]
+late panel 67 10
+celex zeros 0 [-0.86 -0.56 -0.3 ]
+me zeros 1 [-0.6  -0.32 -0.04]
+individual P0 P1 0.7326986590330181 0.2123159736312022
+slink 0.11632361273189705 ratio vs equal 1.3958833527827645 rank 4
+[(0.21198681583399037, 'spew'), (0.14918717162206457, 'chide'), (0.14073500254250187, 'snip'), (0.11632361273189705, 'slink'), (0.10092443926671583, 'delve'), (0.08631408167542612, 'flay'), (0.07257523142237626, 'wreak'), (0.0597957812405637, 'sup'), (0.03748361959437953, 'hew'), (0.01660549078362112, 'bide'), (0.006149311644437784, 'rue'), (0.0019194416420258327, 'shrive')]
+centre P0 P1 0.8506722559745066 0.12241030690392252
+slink 0.08333333333333333 ratio vs equal 1.0 rank 1
