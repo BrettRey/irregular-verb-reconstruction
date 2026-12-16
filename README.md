@@ -3,6 +3,8 @@
 
 Brett Reynolds (2026) · [Preprint on LingBuzz](https://lingbuzz.net/lingbuzz/010616) · [Computational supplement](SUPPLEMENT.md)
 
+Submitted to the *Journal of Language Evolution* on 16 December 2026.
+
 What happens when we leave *slink* out of a study of 177 English irregular verbs? In the rarest frequency class, the modern count drops from one to zero. The published regression then stops following eight other verbs in 1100. The lost nine centuries explain why the estimated relationship weakens in the original frequency series.
 
 ![Class counts and fitted rates with all dates, with the rarest class observed only to 1100, and with slink omitted](results/jole-dates-fits.png)
